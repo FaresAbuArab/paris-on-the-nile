@@ -3898,7 +3898,7 @@ function labels(){const W=dt.clientWidth,H=dt.clientHeight,m=new Ne().multiplyMa
     if(!t.w||t.small!==small){t.w=el.offsetWidth;t.h=el.offsetHeight;t.small=small}
     const w=t.w,h=t.h;let best=1e12,bp=null;
     for(let i=0;i<C2.length;i++){const[cx,cy]=C2[i],x=ax+cx*(w/2+(cx?10:0)),y=ay-14-cy*(h+4),r=[x-w/2,y-h,x+w/2,y];
-      let c=Math.hypot(x-ax,y-ay)*(t.last===i?.55:1)*3;
+      let c=Math.hypot(x-ax,y-ay)*(t.last===i?.7:1)*(small?14:4);
       c+=(Math.max(0,6-r[0])+Math.max(0,r[2]-W+6)+Math.max(0,6-r[1])+Math.max(0,r[3]-H+6))*400;
       for(const d of done)c+=over(r,d)*60;for(const u of ui)c+=over(r,u)*60;
       for(let j=0;j<boxes.length;j++)c+=over(r,boxes[j])*(j===k?.35:j>=6?4:.5);
